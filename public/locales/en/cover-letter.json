@@ -1,0 +1,11 @@
+{
+    "name": "Serhii Malakhov",
+    "paragraphs": [
+        "I am writing to express my strong interest in a Frontend Developer position at your company. With 4+ years of experience building production React, React Native, and TypeScript applications across fintech, gaming, and automation projects, I bring a proven track record of owning projects end-to-end — from architecture through testing and deployment.",
+        "At Superfund Technologies, I single-handedly architected and built the admin website for a cryptocurrency trading platform from scratch, implementing real-time market data visualization and robust user management while maintaining 90%+ test coverage with Cypress and Playwright. I also contributed to the companion React Native mobile app, adding real-time price alerts, portfolio management, and biometric authentication. More recently, at BGaming I owned the full lifecycle of frontend development for live casino games, and at PowerIt I combined frontend development with N8N automation workflows that streamlined the team's lead generation process.",
+        "Across freelance and agency projects, I have also delivered client-facing websites end-to-end — scoping requirements directly with clients and shipping polished, production-ready sites with React, WordPress, and modern tooling. This range gives me the flexibility to adapt quickly to a team's stack while consistently delivering clean, well-tested, and maintainable code.",
+        "I am eager to discuss how my skills can benefit your team. Thank you for your consideration."
+    ],
+    "closing": "Sincerely,",
+    "signature": "Serhii Malakhov"
+}

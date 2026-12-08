@@ -34,7 +34,10 @@ const ArticleDetailsPage = (props: ArticleDetailsPageProps) => {
 
     return (
         <DynamicModuleLoader reducers={reducers} removeAfterUnmount>
+            {/* key={id} remounts the page when another article is opened
+                in the same tab, so comments and scroll position are reset */}
             <StickyContentLayout
+                key={id}
                 content={
                     <Page
                         className={classNames(cls.ArticleDetailsPage, {}, [

@@ -31,7 +31,7 @@ export const ArticleRecommendationsList = memo(
                 className={classNames('', {}, [className])}
             >
                 <Text size="l" title={t('Рекомендуем')} />
-                <ArticleList articles={articles} target="_blank" />
+                <ArticleList articles={articles} />
             </VStack>
         );
     },

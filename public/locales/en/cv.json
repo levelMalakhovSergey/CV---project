@@ -1,0 +1,140 @@
+{
+    "title": "MOST WANTED",
+    "photoAlt": "Serhii Malakhov",
+    "stamp": "HIRED",
+    "sections": {
+        "contacts": "[ CONTACTS ]",
+        "languages": "[ LANGUAGES ]",
+        "education": "[ EDUCATION ]",
+        "projects": "[ PROJECTS ]",
+        "subject": "[ SUBJECT FILE: MALAKHOV, SERHII ]",
+        "skills": "[ SKILLS ]",
+        "experience": "[ WORK EXPERIENCE ]"
+    },
+    "contacts": {
+        "location": "Location:",
+        "locationValue": "Krakow, Poland · CET/CEST (UTC+1/+2)",
+        "phone": "Phone:",
+        "email": "Email:",
+        "profile": "Profile:"
+    },
+    "languages": [
+        "English — C1",
+        "Polish — B2",
+        "Ukrainian — Native",
+        "Russian — Fluent"
+    ],
+    "education": [
+        {
+            "name": "Advanced Frontend Course",
+            "details": "(08/2025 - 12/2025), Poland — Studied Redux, testing (unit, integration, e2e, screenshot), i18n for multi-language support, and JSON Server; built the CV Project (this website) as the final project."
+        },
+        {
+            "name": "Kharkiv Polytechnic Institute",
+            "details": "— Bachelor's Degree, Software Development (2017 - 2021), Kharkiv — Coursework: C++, C#, MySQL, JavaScript, TypeScript, PostgreSQL, Figma, OOP."
+        },
+        {
+            "name": "A-Level Frontend Course",
+            "details": "(09/2020 - 02/2021), Kharkiv — Coursework: React, OOP, ASP.NET, Databases, JavaScript."
+        }
+    ],
+    "projects": [
+        {
+            "name": "ingame.com.ua",
+            "details": "— large, feature-rich website for a quest-room (escape room) company, built with React, PostgreSQL, and WordPress, with extensive booking and business logic."
+        },
+        {
+            "name": "nosaldesign.com",
+            "details": "— website for a home-design ordering service, built with HTML, JavaScript, CSS, and WordPress."
+        },
+        {
+            "name": "nika-patent.com.ua",
+            "details": "— website for a patent-law firm, built with HTML, JavaScript, CSS, and WordPress, integrated with Ukraine's national patent database."
+        },
+        {
+            "name": "jobadvice.agency",
+            "details": "— agency website built with HTML, JavaScript, CSS, and WordPress."
+        },
+        {
+            "name": "EL-Lugo",
+            "details": "— online store built with HTML, JavaScript, CSS, and WordPress, integrated with a worldwide shipping/delivery service."
+        }
+    ],
+    "subject": {
+        "nameLabel": "Name:",
+        "name": "Serhii Malakhov",
+        "roleLabel": "Role:",
+        "role": "Frontend Developer / AI/ML Engineer — React / React Native / TypeScript / AI-assisted development (Claude Code, N8N)",
+        "experienceLabel": "Summary:",
+        "experience": "Frontend Developer with 5+ years of experience building production React, React Native, and TypeScript applications across fintech, gaming, and automation projects. Single-handedly architected and shipped a cryptocurrency trading platform's admin system from the ground up — using React Hooks, Custom Hooks, Context API, and Vite within a monorepo setup, with Docker containerization and frontend-side PDF/DOCX document generation — delivered live casino games, and built AI-agent automation tooling with N8N and AI tools such as Claude, including CRM data workflows (Keeper CRM, Metabase). Comfortable owning a project end-to-end — architecture, testing (Vitest/Jest, Cypress, Playwright), and deployment — within Agile, cross-functional teams. Available for remote or hybrid roles across European time zones."
+    },
+    "skills": [
+        {
+            "category": "Frontend:",
+            "items": "React (Hooks, Custom Hooks, Context API), React Native, Vue, Next.js, TypeScript, JavaScript, HTML5, CSS, Tailwind CSS, Ant Design, Redux / Redux Saga / Jotai, React Query"
+        },
+        {
+            "category": "Build tools & testing:",
+            "items": "Vite, Vitest, Jest, Cypress, Playwright, unit / integration / e2e testing"
+        },
+        {
+            "category": "APIs & Backend:",
+            "items": "REST & GraphQL APIs, Node.js, Fetch / Axios, PostgreSQL, C#, C++, Java, Spring, Python (currently learning)"
+        },
+        {
+            "category": "Document generation:",
+            "items": "frontend-side PDF and DOCX generation for reports and exports"
+        },
+        {
+            "category": "Tooling:",
+            "items": "Git, Docker, monorepo setups, Webpack, Figma, Jira, Confluence"
+        },
+        {
+            "category": "Ways of working:",
+            "items": "Agile / Scrum, cross-functional collaboration"
+        },
+        {
+            "category": "AI-assisted development:",
+            "items": "Claude Code, N8N"
+        }
+    ],
+    "jobs": [
+        {
+            "title": "Frontend Game Developer - BGaming, Remote (03/2026 - 06/2026)",
+            "bullets": [
+                "Owned full-lifecycle frontend development for casino games, from pre-launch build through post-launch support, within Agile sprints.",
+                "Monitored live games for stability issues and shipped fixes and feature updates for derivative products with minimal downtime.",
+                "Coordinated with QA and game designers to resolve reported bugs and balance issues after release."
+            ]
+        },
+        {
+            "title": "Frontend / AI/ML Engineer, Manager Assistant - PowerIt, Krakow (08/2025 - Present)",
+            "bullets": [
+                "Built N8N automation workflows that automated client research and lead generation, cutting down manual prospecting work for the team.",
+                "Pulled data from Keeper CRM to visualize in Metabase, and verified data accuracy after a CRM data migration, supporting reporting and decision-making.",
+                "Used Claude (Anthropic) alongside N8N to design automation workflows, generate code, and speed up client research and reporting tasks.",
+                "Developed and maintained client-facing websites using HTML, JavaScript/TypeScript, CSS, React, and WordPress.",
+                "Contributed frontend work to the company's Vue-based web application."
+            ]
+        },
+        {
+            "title": "Frontend Developer - Freelance, Remote (03/2025 - 08/2025)",
+            "bullets": [
+                "Designed and built client websites end-to-end using React, HTML, CSS, SASS, and WordPress, from requirements through launch.",
+                "Worked directly with clients to scope requirements, then delivered and handed off finished sites."
+            ]
+        },
+        {
+            "title": "Frontend Developer - Superfund Technologies, Krakow (04/2022 - 02/2025)",
+            "bullets": [
+                "Single-handedly architected and built a cryptocurrency trading platform's admin website from scratch within a monorepo setup (Vite-based build), owning system design, technology stack, and deployment decisions end-to-end.",
+                "Built the admin system's real-time market data visualization, trade monitoring, and user management tools, integrating REST/GraphQL APIs via Fetch and Axios, and serving as the operational hub for monitoring trading activity, managing accounts, and overseeing platform security.",
+                "Built custom React Hooks and used Context API alongside Jotai for state management; maintained code quality with Vitest/Jest unit tests plus Cypress and Playwright end-to-end tests, reaching 90%+ test coverage on critical components.",
+                "Implemented frontend-side PDF and DOCX document generation for the platform's reporting and export features.",
+                "Containerized the application with Docker and worked within an Agile team — daily stand-ups, sprint planning, retrospectives — managing feature branches and pull requests through Git.",
+                "Contributed to the companion React Native mobile app, including real-time price alerts, portfolio management, secure authentication with biometric verification, and live order-book visualization."
+            ]
+        }
+    ],
+    "consent": "I consent to the processing of my personal data for recruitment purposes, as well as for future recruitment, in accordance with Article 6(1)(a) of the Regulation (EU) 2016/679 of the European Parliament and of the Council of April 27, 2016 on the protection of individuals with regard to the processing of personal data and on the free movement of such data and repealing Directive 95/46/EC (General Data Protection Regulation)."
+}

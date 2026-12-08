@@ -1,0 +1,140 @@
+{
+    "title": "POSZUKIWANY",
+    "photoAlt": "Serhii Malakhov",
+    "stamp": "ZATRUDNIONY",
+    "sections": {
+        "contacts": "[ KONTAKT ]",
+        "languages": "[ JĘZYKI ]",
+        "education": "[ WYKSZTAŁCENIE ]",
+        "projects": "[ PROJEKTY ]",
+        "subject": "[ AKTA: MALAKHOV, SERHII ]",
+        "skills": "[ UMIEJĘTNOŚCI ]",
+        "experience": "[ DOŚWIADCZENIE ZAWODOWE ]"
+    },
+    "contacts": {
+        "location": "Lokalizacja:",
+        "locationValue": "Kraków, Polska · CET/CEST (UTC+1/+2)",
+        "phone": "Telefon:",
+        "email": "E-mail:",
+        "profile": "Profil:"
+    },
+    "languages": [
+        "Angielski — C1",
+        "Polski — B2",
+        "Ukraiński — ojczysty",
+        "Rosyjski — biegły"
+    ],
+    "education": [
+        {
+            "name": "Zaawansowany kurs frontendu",
+            "details": "(08/2025 - 12/2025), Polska — Redux, testy (jednostkowe, integracyjne, e2e, screenshotowe), i18n do obsługi wielu języków oraz JSON Server; projekt końcowy: ta strona CV."
+        },
+        {
+            "name": "Charkowski Instytut Politechniczny",
+            "details": "— licencjat, tworzenie oprogramowania (2017 - 2021), Charków — przedmioty: C++, C#, MySQL, JavaScript, TypeScript, PostgreSQL, Figma, OOP."
+        },
+        {
+            "name": "Kurs frontendu A-Level",
+            "details": "(09/2020 - 02/2021), Charków — przedmioty: React, OOP, ASP.NET, bazy danych, JavaScript."
+        }
+    ],
+    "projects": [
+        {
+            "name": "ingame.com.ua",
+            "details": "— duży, rozbudowany serwis firmy prowadzącej escape roomy, zbudowany w React, PostgreSQL i WordPress, z rozbudowaną logiką rezerwacji i procesów biznesowych."
+        },
+        {
+            "name": "nosaldesign.com",
+            "details": "— strona serwisu zamawiania projektów wnętrz, zbudowana w HTML, JavaScript, CSS i WordPress."
+        },
+        {
+            "name": "nika-patent.com.ua",
+            "details": "— strona kancelarii patentowej w HTML, JavaScript, CSS i WordPress, zintegrowana z krajową bazą patentową Ukrainy."
+        },
+        {
+            "name": "jobadvice.agency",
+            "details": "— strona agencji zbudowana w HTML, JavaScript, CSS i WordPress."
+        },
+        {
+            "name": "EL-Lugo",
+            "details": "— sklep internetowy w HTML, JavaScript, CSS i WordPress, zintegrowany z międzynarodową usługą dostaw."
+        }
+    ],
+    "subject": {
+        "nameLabel": "Imię i nazwisko:",
+        "name": "Serhii Malakhov",
+        "roleLabel": "Stanowisko:",
+        "role": "Frontend Developer / AI/ML Engineer — React / React Native / TypeScript / programowanie wspierane przez AI (Claude Code, N8N)",
+        "experienceLabel": "Podsumowanie:",
+        "experience": "Frontend Developer z ponad 5-letnim doświadczeniem w tworzeniu produkcyjnych aplikacji w React, React Native i TypeScript w projektach z branży fintech, gier i automatyzacji. Samodzielnie zaprojektowałem i wdrożyłem od podstaw system administracyjny platformy do handlu kryptowalutami — z użyciem React Hooks, własnych hooków, Context API i Vite w monorepo, z konteneryzacją w Dockerze i generowaniem dokumentów PDF/DOCX po stronie frontendu. Dostarczałem gry kasynowe live oraz budowałem narzędzia automatyzacji oparte na agentach AI z N8N i narzędziami AI, takimi jak Claude, w tym procesy pracy z danymi CRM (Keeper CRM, Metabase). Potrafię prowadzić projekt od początku do końca — architektura, testy (Vitest/Jest, Cypress, Playwright) i wdrożenie — w zespołach Agile. Jestem otwarty na pracę zdalną lub hybrydową w europejskich strefach czasowych."
+    },
+    "skills": [
+        {
+            "category": "Frontend:",
+            "items": "React (Hooks, własne hooki, Context API), React Native, Vue, Next.js, TypeScript, JavaScript, HTML5, CSS, Tailwind CSS, Ant Design, Redux / Redux Saga / Jotai, React Query"
+        },
+        {
+            "category": "Budowanie i testy:",
+            "items": "Vite, Vitest, Jest, Cypress, Playwright, testy jednostkowe / integracyjne / e2e"
+        },
+        {
+            "category": "API i backend:",
+            "items": "REST i GraphQL API, Node.js, Fetch / Axios, PostgreSQL, C#, C++, Java, Spring, Python (w trakcie nauki)"
+        },
+        {
+            "category": "Generowanie dokumentów:",
+            "items": "generowanie PDF i DOCX po stronie frontendu na potrzeby raportów i eksportów"
+        },
+        {
+            "category": "Narzędzia:",
+            "items": "Git, Docker, monorepo, Webpack, Figma, Jira, Confluence"
+        },
+        {
+            "category": "Sposób pracy:",
+            "items": "Agile / Scrum, współpraca w zespołach interdyscyplinarnych"
+        },
+        {
+            "category": "Programowanie wspierane przez AI:",
+            "items": "Claude Code, N8N"
+        }
+    ],
+    "jobs": [
+        {
+            "title": "Frontend Game Developer - BGaming, zdalnie (03/2026 - 06/2026)",
+            "bullets": [
+                "Odpowiadałem za pełny cykl frontendowy gier kasynowych — od wersji przed premierą po wsparcie po wydaniu — w sprintach Agile.",
+                "Monitorowałem stabilność gier live i wdrażałem poprawki oraz aktualizacje produktów pochodnych przy minimalnych przestojach.",
+                "Współpracowałem z QA i projektantami gier przy usuwaniu zgłoszonych błędów i poprawkach balansu po wydaniu."
+            ]
+        },
+        {
+            "title": "Frontend / AI/ML Engineer, asystent menedżera - PowerIt, Kraków (08/2025 - obecnie)",
+            "bullets": [
+                "Zbudowałem w N8N automatyzacje researchu klientów i generowania leadów, ograniczając ręczne wyszukiwanie klientów w zespole.",
+                "Pobierałem dane z Keeper CRM do wizualizacji w Metabase i weryfikowałem ich poprawność po migracji CRM, wspierając raportowanie i podejmowanie decyzji.",
+                "Wykorzystywałem Claude (Anthropic) razem z N8N do projektowania automatyzacji, generowania kodu i przyspieszania researchu klientów oraz raportowania.",
+                "Tworzyłem i utrzymywałem strony klientów w HTML, JavaScript/TypeScript, CSS, React i WordPress.",
+                "Rozwijałem frontend firmowej aplikacji webowej opartej na Vue."
+            ]
+        },
+        {
+            "title": "Frontend Developer - freelance, zdalnie (03/2025 - 08/2025)",
+            "bullets": [
+                "Projektowałem i tworzyłem strony dla klientów w React, HTML, CSS, SASS i WordPress — od wymagań po uruchomienie.",
+                "Współpracowałem bezpośrednio z klientami przy ustalaniu wymagań, a następnie dostarczałem i przekazywałem gotowe strony."
+            ]
+        },
+        {
+            "title": "Frontend Developer - Superfund Technologies, Kraków (04/2022 - 02/2025)",
+            "bullets": [
+                "Samodzielnie zaprojektowałem i zbudowałem od podstaw panel administracyjny platformy do handlu kryptowalutami w monorepo (budowanie w Vite), odpowiadając za architekturę, stos technologiczny i wdrożenie.",
+                "Stworzyłem wizualizację danych rynkowych w czasie rzeczywistym, monitoring transakcji i zarządzanie użytkownikami z integracją REST/GraphQL API przez Fetch i Axios — centrum kontroli handlu, kont i bezpieczeństwa platformy.",
+                "Tworzyłem własne hooki React i używałem Context API razem z Jotai do zarządzania stanem; dbałem o jakość kodu testami jednostkowymi w Vitest/Jest oraz testami e2e w Cypress i Playwright, osiągając ponad 90% pokrycia kluczowych komponentów.",
+                "Zaimplementowałem generowanie dokumentów PDF i DOCX po stronie frontendu na potrzeby raportów i eksportów platformy.",
+                "Skonteneryzowałem aplikację w Dockerze i pracowałem w zespole Agile — daily, planowanie sprintów, retrospektywy — prowadząc gałęzie funkcjonalne i pull requesty w Git.",
+                "Rozwijałem towarzyszącą aplikację mobilną w React Native: alerty cenowe w czasie rzeczywistym, zarządzanie portfelem, bezpieczne logowanie biometryczne i wizualizację arkusza zleceń."
+            ]
+        }
+    ],
+    "consent": "Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji, a także przyszłych procesów rekrutacyjnych, zgodnie z art. 6 ust. 1 lit. a Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO)."
+}
