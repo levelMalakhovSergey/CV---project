@@ -39,3 +39,34 @@
   height: 100%;
   width: 100%;
 }
+
+.content {
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .MainLayout {
+    grid-template-areas:
+      'sidebar rightbar'
+      'sidebar content';
+    grid-template-columns: min-content minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  .sidebar {
+    padding: 8px;
+  }
+
+  .content {
+    padding: 0 12px 16px;
+  }
+
+  .rightbar {
+    position: static;
+    height: auto;
+  }
+
+  .toolbar {
+    display: none;
+  }
+}

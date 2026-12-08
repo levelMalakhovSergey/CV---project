@@ -127,3 +127,33 @@
         width: 100%;
     }
 }
+
+.dossier-section p,
+.dossier-section li {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .dossier-background {
+        padding: 0;
+        min-height: auto;
+    }
+
+    .dossier-paper {
+        padding: 1em;
+    }
+
+    .classified-stamp {
+        font-size: 1.8em;
+        border-width: 3px;
+    }
+
+    .left-panel {
+        max-width: none;
+    }
+
+    .right-panel {
+        border-left: none;
+        padding-left: 0;
+    }
+}

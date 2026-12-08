@@ -47,3 +47,9 @@
         transform: scale(0.2);
     }
 }
+
+@media (max-width: 768px) {
+    .content {
+        max-width: 90%;
+    }
+}

@@ -10,37 +10,24 @@ const MainPage = () => {
         <Page data-testid="MainPage">
             <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
                 <h1>{t('Главная страница')}</h1>
-                {/* eslint-disable max-len */}
+                <p>{t('Описание сайта')}</p>
                 <p>
-                    {t(
-                        'This website is designed and modyfied to show technologies and approaches i know and do to write clean, welltested and readable code',
-                    )}
-                </p>
-                {/* eslint-enable max-len */}
-                <p>
-                    {t('Please Log In to see secured Routes')}{' '}
+                    {t('Войдите, чтобы увидеть закрытые страницы')}{' '}
                     <span style={{ fontWeight: 'bold' }}>
-                        {t('name:admin password:123')}
+                        {t('Тестовый логин и пароль')}
                     </span>
                 </p>
+                <p>{t('Описание базы данных')}</p>
+                <p>{t('Описание оптимизации')}</p>
                 <p>
-                    {t(
-                        'I did basic database to store articles, user info/settings, comments',
-                    )}
+                    {t('Моё резюме — на странице')}{' '}
+                    <Link to={getRouteAbout()}>{t('О мне')}</Link>
                 </p>
                 <p>
-                    {t(
-                        'I use lazy loading and asynk reducers for brilliant optimization',
-                    )}
-                </p>
-                <p>
-                    {t('You can check my CV on')}{' '}
-                    <Link to={getRouteAbout()}>{t('About Page')}</Link>
-                </p>
-                <p>
-                    {t('Check My cower letter on')}{' '}
-                    <Link to={getRouteCowerLetter()}>{t('Cover Letter')}</Link>{' '}
-                    {t('page')}
+                    {t('Сопроводительное письмо — на странице')}{' '}
+                    <Link to={getRouteCowerLetter()}>
+                        {t('Сопроводительное письмо')}
+                    </Link>
                 </p>
             </div>
         </Page>

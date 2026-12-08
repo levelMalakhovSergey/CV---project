@@ -15,11 +15,14 @@ interface SidebarProps {
 }
 
 export const Sidebar = memo(({ className }: SidebarProps) => {
-    const [collapsed, setCollapsed] = useState(false);
+    const [collapsed, setCollapsed] = useState(
+        () =>
+            typeof window !== 'undefined' &&
+            window.matchMedia('(max-width: 768px)').matches,
+    );
     const sidebarItemsList = useSidebarItems();
 
     const onToggle = () => {
-        console.log(collapsed);
         setCollapsed((prev) => !prev);
     };
 

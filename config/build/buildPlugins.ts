@@ -1,3 +1,4 @@
+import path from 'path';
 import HtmlWebpackPlugin from 'html-webpack-plugin';
 import webpack from 'webpack';
 import MiniCssExtractPlugin from 'mini-css-extract-plugin';
@@ -54,6 +55,10 @@ export function buildPlugins({
         plugins.push(new CopyPlugin({
             patterns: [
                 { from: paths.locales, to: paths.buildLocales },
+                {
+                    from: path.resolve(path.dirname(paths.html), 'images'),
+                    to: path.resolve(paths.build, 'images'),
+                },
             ],
         }));
     }

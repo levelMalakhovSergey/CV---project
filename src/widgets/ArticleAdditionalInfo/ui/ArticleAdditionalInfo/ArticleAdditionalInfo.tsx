@@ -13,7 +13,7 @@ interface ArticleAdditionalInfoProps {
     author: User;
     createdAt: string;
     views: number;
-    onEdit: () => void;
+    onEdit?: () => void;
 }
 
 export const ArticleAdditionalInfo = memo(
@@ -33,7 +33,9 @@ export const ArticleAdditionalInfo = memo(
                     <Text text={author.username} bold />
                     <Text text={createdAt} />
                 </HStack>
-                <Button onClick={onEdit}>{t('Редактировать')}</Button>
+                {onEdit && (
+                    <Button onClick={onEdit}>{t('Редактировать')}</Button>
+                )}
                 <Text text={t('{{count}} просмотров', { count: views })} />
             </VStack>
         );
