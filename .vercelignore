@@ -1,10 +1,12 @@
-node_modules
-build
-storybook-static
-reports
-.loki
-cypress
-docs
-extractedTranslations
-json-server/*.pem
-cv-project-context-handoff.md
+# Paths are anchored to the project root with "/":
+# a bare "build" would also exclude config/build (webpack config)
+/node_modules
+/build
+/storybook-static
+/reports
+/.loki
+/cypress
+/docs
+/extractedTranslations
+/json-server/*.pem
+/cv-project-context-handoff.md
