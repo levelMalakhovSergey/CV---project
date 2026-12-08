@@ -17,7 +17,7 @@ export enum AppRoutes {
 export const getRouteMain = () => '/';
 export const getRouteSettings = () => '/settings';
 export const getRouteAbout = () => '/about';
-export const getRouteCowerLetter = () => '/cower_letter';
+export const getRouteCowerLetter = () => '/cower-letter';
 export const getRouteProfile = (id: string) => `/profile/${id}`;
 export const getRouteArticles = () => '/articles';
 export const getRouteArticleDetails = (id: string) => `/articles/${id}`;

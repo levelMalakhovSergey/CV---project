@@ -26,6 +26,7 @@ export default {
     moduleNameMapper: {
         '\\.s?css$': 'identity-obj-proxy',
         '\\.svg': path.resolve(__dirname, 'jestEmptyComponent.tsx'),
+        '\\.(jpg|jpeg|png|gif)$': path.resolve(__dirname, 'jestFileMock.ts'),
         '^@/(.*)$': '<rootDir>/src/$1',
     },
     reporters: [

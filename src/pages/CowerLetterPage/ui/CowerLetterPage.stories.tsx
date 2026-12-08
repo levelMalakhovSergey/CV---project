@@ -3,7 +3,6 @@ import { ComponentMeta, ComponentStory } from '@storybook/react';
 import { ThemeDecorator } from '@/shared/config/storybook/ThemeDecorator/ThemeDecorator';
 import { Theme } from '@/shared/const/theme';
 import CowerLetterPage from './CowerLetterPage';
-import { StoreDecorator } from '@/shared/config/storybook/StoreDecorator/StoreDecorator';
 
 export default {
     title: 'pages/CowerLetterPage',
@@ -13,19 +12,13 @@ export default {
     },
 } as ComponentMeta<typeof CowerLetterPage>;
 
-const Template: ComponentStory<typeof CowerLetterPage> = () => <CowerLetterPage />;
+const Template: ComponentStory<typeof CowerLetterPage> = () => (
+    <CowerLetterPage />
+);
 
 export const Normal = Template.bind({});
 Normal.args = {};
-Normal.decorators = [
-    StoreDecorator({
-           }),
-];
 
 export const Dark = Template.bind({});
 Dark.args = {};
 Dark.decorators = [ThemeDecorator(Theme.DARK)];
-Dark.decorators = [
-    StoreDecorator({
-           }),
-];

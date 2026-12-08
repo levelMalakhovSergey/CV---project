@@ -1,9 +1,4 @@
 {
-    "Вариант интерфейса":"Interface option",
-    "Новый": "New",
-    "Старый": "Old",
-"Настройки пользователя":"User settings",
-
     "Тестовый пример": "Test example",
     "Перевод": "Translate",
     "Главная страница": "Main page",
@@ -14,6 +9,7 @@
     "Обновить страницу": "Reload page",
     "throw error": "throw error",
     "Главная": "Main",
+    "App Logo": "App Logo",
     "О мне": "About me",
     "Сопроводительное письмо": "Cower Letter",
     "Переключить": "Toggle",

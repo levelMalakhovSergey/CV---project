@@ -1,0 +1,10 @@
+node_modules
+build
+storybook-static
+reports
+.loki
+cypress
+docs
+extractedTranslations
+json-server/*.pem
+cv-project-context-handoff.md

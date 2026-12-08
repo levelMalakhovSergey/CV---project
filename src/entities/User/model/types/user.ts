@@ -1,5 +1,4 @@
 import { UserRole } from '../consts/userConsts';
-import { FeatureFlags } from '@/shared/types/featureFlags';
 import { JsonSettings } from './jsonSettings';
 
 export interface User {
@@ -7,7 +6,6 @@ export interface User {
     username: string;
     avatar?: string;
     roles?: UserRole[];
-    features?: FeatureFlags;
     jsonSettings?: JsonSettings;
 }
 

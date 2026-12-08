@@ -1,5 +1,6 @@
 import { MainPage } from '@/pages/MainPage';
 import { AboutPage } from '@/pages/AboutPage';
+import { CowerLetterPage } from '@/pages/CowerLetterPage';
 import { ProfilePage } from '@/pages/ProfilePage';
 import { ArticlesPage } from '@/pages/ArticlesPage';
 import { ArticleDetailsPage } from '@/pages/ArticleDetailsPage';
@@ -11,6 +12,7 @@ import { NotFoundPage } from '@/pages/NotFoundPage';
 import {
     AppRoutes,
     getRouteAbout,
+    getRouteCowerLetter,
     getRouteAdmin,
     getRouteArticleCreate,
     getRouteArticleDetails,
@@ -20,11 +22,9 @@ import {
     getRouteMain,
     getRouteProfile,
     getRouteSettings,
-    getRouteCowerLetter,
 } from '@/shared/const/router';
 import { AppRoutesProps } from '@/shared/types/router';
 import { SettingsPage } from '@/pages/SettingsPage';
-import { CowerLetterPage } from '@/pages/CowerLetterPage';
 
 export const routeConfig: Record<AppRoutes, AppRoutesProps> = {
     [AppRoutes.MAIN]: {

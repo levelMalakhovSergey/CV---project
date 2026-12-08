@@ -1,10 +1,9 @@
-import React, { memo } from 'react';
+import { memo } from 'react';
+import { useTranslation } from 'react-i18next';
 import cls from './AppLogo.module.scss';
 import { HStack } from '../Stack';
-// import AppSvg from '@/shared/assets/icons/app-image.svg';
-import { classNames } from '@/shared/lib/classNames/classNames';
 import AppLogoGif from '@/shared/assets/icons/app-gif.gif';
-
+import { classNames } from '@/shared/lib/classNames/classNames';
 
 interface AppLogoProps {
     className?: string;
@@ -12,16 +11,17 @@ interface AppLogoProps {
 }
 
 export const AppLogo = memo(({ className, size = 100 }: AppLogoProps) => {
+    const { t } = useTranslation();
+
     return (
         <HStack
             max
             justify="center"
             className={classNames(cls.appLogoWrapper, {}, [className])}
         >
-            
-                   <img
+            <img
                 src={AppLogoGif}
-                alt={"App Logo"}
+                alt={t('App Logo')}
                 width={size}
                 height={size}
                 className={cls.appLogo}
